@@ -22,7 +22,12 @@ card.innerHTML = `
 <img src="${product.image}">
 <h3>${product.title}</h3>
 <p class="price">$${product.price}</p>
+
 `
+
+card.addEventListener("click", ()=>{
+window.location.href = `product.html?id=${product.id}`
+})
 
 productsContainer.appendChild(card)
 })
